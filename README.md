@@ -4,7 +4,7 @@
 ![GitHub Workflow Status](https://github.com/spatie/nova-tags-field/actions/workflows/run-tests.yml/badge.svg)
 [![Total Downloads](https://img.shields.io/packagist/dt/spatie/nova-tags-field.svg?style=flat-square)](https://packagist.org/packages/spatie/nova-tags-field)
 
-This package contains a Nova field to add tags to resources. Under the hood it uses the [spatie/laravel-tags](https://docs.spatie.be/laravel-tags) package.
+This package contains a Nova field to add tags to resources. Under the hood it uses the [spatie/laravel-tags](https://spatie.be/docs/laravel-tags) package.
 
 ## Support us
 
@@ -91,7 +91,7 @@ Tags::make('Tags')->limit($maxNumberOfTags),
 
 ## Using types
 
-The [underlying tags package](https://github.com/spatie/laravel-tags) has support for [tag types](https://docs.spatie.be/laravel-tags/v2/advanced-usage/using-types). To make your tags field save tags of a certain type just tack on the name of type when adding the field to your Nova resource.
+The [underlying tags package](https://github.com/spatie/laravel-tags) has support for [tag types](https://spatie.be/docs/laravel-tags/v2/advanced-usage/using-types). To make your tags field save tags of a certain type just tack on the name of type when adding the field to your Nova resource.
 
 ```php
 // in your Nova resource
@@ -167,7 +167,7 @@ public function fields(NovaRequest $request)
 
 ## Working with tags
 
-For more info on how to work with the saved tags, head over to [the docs of spatie/laravel-tags](https://docs.spatie.be/laravel-tags/).
+For more info on how to work with the saved tags, head over to [the docs of spatie/laravel-tags](https://spatie.be/docs/laravel-tags/).
 
 ## Administering tags in Nova
 
